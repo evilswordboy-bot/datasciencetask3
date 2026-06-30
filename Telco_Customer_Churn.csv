@@ -1,0 +1,14 @@
+customerID,Name,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,Contract,MonthlyCharges,TotalCharges,Churn
+C001,Vijay,Male,0,Yes,No,24,Yes,Fiber optic,Month-to-month,799,19176,No
+C002,Ajith Kumar,Male,0,Yes,Yes,36,Yes,DSL,One year,699,25164,No
+C003,Suriya,Male,0,No,No,18,Yes,Fiber optic,Month-to-month,899,16182,Yes
+C004,Vishal,Male,0,Yes,No,48,Yes,DSL,Two year,599,28752,No
+C005,Arya,Male,0,No,No,12,Yes,Fiber optic,Month-to-month,749,8988,Yes
+C006,Sivakarthikeyan,Male,0,Yes,Yes,30,Yes,DSL,One year,649,19470,No
+C007,Pradeep Ranganathan,Male,0,No,No,10,Yes,Fiber optic,Month-to-month,699,6990,Yes
+C008,Jiiva,Male,0,Yes,No,42,Yes,DSL,Two year,599,25158,No
+C009,Karthi,Male,0,Yes,Yes,54,Yes,Fiber optic,Two year,899,48546,No
+C010,Yash,Male,0,Yes,No,60,Yes,Fiber optic,Two year,999,59940,No
+C011,Prabhu,Male,1,Yes,Yes,72,Yes,DSL,Two year,549,39528,No
+C012,Ram Charan,Male,0,Yes,No,40,Yes,Fiber optic,One year,849,33960,No
+C013,N. T. Rama Rao Jr.,Male,0,No,No,20,Yes,Fiber optic,Month-to-month,799,15980,Yes
